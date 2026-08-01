@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "@types/node": "^26.1.2",
+    "excel": "^1.0.1",
+    "pdf-parse": "^2.4.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^7.0.2",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.62.0"
+  },
+  "scripts": {}
+}
