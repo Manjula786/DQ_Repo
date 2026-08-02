@@ -15,6 +15,7 @@ export class LoginPageSteps {
     //Method to launch the application
     async launchApplication() {
         await this.web.launchApplication(config.app.url, config.app.title);
+    
     }
 
     //Method to verify login page is displayed 
@@ -24,7 +25,7 @@ export class LoginPageSteps {
 
     //Method to enter username and password 
     async enterCredentials(username: string, password?: string) {
-        await this.web.enterText(loginPage.businessEmailTextBox, username);
+        await this.web.enterText(loginPage.usernameTextBox, username);
         if (password) {
             await this.web.enterText(loginPage.passwordTextBox, password);
         }

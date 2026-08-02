@@ -1,9 +1,9 @@
 {
     "app":{
-        "url":"https://accounts.creatio.com/login/alm",
-        "title":"Log in | Creatio",
-        "username":"bharattechacademy5@outlook.com",
-        "password":"BharathTechAcademy#1234"
+        "url":"https://qa-intranet.ovaledge.net/qlab07/login",
+        "title":"",
+        "username":"manjula.buddappagari",
+        "password":"Admin@123456"
     },
     "api":{
         "base_url":"https://api.github.com",
@@ -20,4 +20,6 @@
         "model":"llama2-7b-chat",
         "timeout":30000
     }
+
+ 
 }

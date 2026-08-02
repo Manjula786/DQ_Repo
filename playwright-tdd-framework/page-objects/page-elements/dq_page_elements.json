@@ -1,0 +1,30 @@
+{
+    "DQrulesmenu":"//li[@data-testid='automation.home.userDataQualityMenu_1']",
+
+    "DQRulesOption":"//li[@data-testid='automation.home.userDataQualityRules']",
+    
+    "AddDQRuleButton":"//span[@data-testid='automation.dataquality.elem_20']",
+    "SelectObjectType":"//input[@data-testid='dq.objecttype']",
+    "TableObjectType":"//li[@data-id='oetable']",
+    "ClickOnFunction_DropDown":"//input[@data-testid='dq.functiontype']",
+    "SelectNullDataDensity_Table_Option":"//div[.='Null Data Density Check']",
+    "Enter_Success_Critiria":"//input[@data-testid='dqrule.successvalidation']",
+    "Enter_WarnCritiria":"//input[@data-testid='dqrule.warnvalidation']",
+    "Add_AssociatedObjects_Button":"//button[@id='associateObjects']",
+    "SelectFirstObject":"(//div[@id='bind_object_selector_oetable']//tr)[1]",
+    "Clickon_Save_Addbutton":"//button[contains(@data-testid, 'addobjectbtn-manual')]",
+    "AddRuleName":"//input[@data-testid='dq.addrule']",
+    "Enter_Rule_Purpose":"//div[@data-testid='dq.rulepurpose']//div[@contenteditable='true']",
+
+    "Send_AlertOn_Failure_Toggle":"//input[@data-testid='dq.rulealert']/../../..",
+    "Send_AlertOn_Execution_Failure_Toggle":"//input[@id='alertExecutionFailStatus']/../../../",
+    "Create_ServiceRequestON_Failure_Toggle":"//input[@data-testid='dq.ticketstatus']/../../..",
+    "Apply_CautionTo_DownStream_Toggle":"//input[@class='downstreamStatus dqruleField']/../..",
+    "ClickOn_AddRule":"//button[@data-testid='add_items']",
+
+
+    "Click_On_RuleSerchIcon":"//th[@data-testid='name']//clr-icon[@data-testid='oetablelib.searchicon']",
+    "Enter_RuleName_To_Search":"//input[@data-testid='name']",
+    "First_DQRule":"(//tr[@data-ot='dqrule'])[1]//td[2]"
+
+}
